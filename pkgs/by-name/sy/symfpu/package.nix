@@ -13,18 +13,8 @@ stdenv.mkDerivation (finalAttrs: {
   src = fetchFromGitHub {
     owner = "martin-cs";
     repo = "symfpu";
-    rev =
-      {
-        "1.2.0-unstable-2026-05-13" = "40bdec00e99f8ea1b96c3dac0a05eed11c541639";
-        "0-unstable-2019-05-17" = "8fbe139bf0071cbe0758d2f6690a546c69ff0053";
-      }
-      ."${finalAttrs.version}";
-    hash =
-      {
-        "1.2.0-unstable-2026-05-13" = "sha256-ho0tLWFlPozq5hD+qX6AQiCPxUuRPwnXe9dEfzXwSY0=";
-        "0-unstable-2019-05-17" = "sha256-ONGfvJMo/HXlbxHmkFs9O5nhs6aDM+XuNSPgY+ykxck=";
-      }
-      ."${finalAttrs.version}";
+    rev = "40bdec00e99f8ea1b96c3dac0a05eed11c541639";
+    hash = "sha256-ho0tLWFlPozq5hD+qX6AQiCPxUuRPwnXe9dEfzXwSY0=";
   };
 
   nativeBuildInputs = [ copyPkgconfigItems ];
